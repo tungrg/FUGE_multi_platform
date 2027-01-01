@@ -1,5 +1,7 @@
 # FuGrade for multiple platforms
 
+[Open FuGrade Web](https://tungrg.github.io/fugrade/).
+
 FuGrade Web is a browser editor for unprotected FuGrade gradebooks. It opens
 `.fg` and XML files, edits grades and comments, and downloads a new `.fg`.
 Use **Try an example** to explore the editor with fictional students.
